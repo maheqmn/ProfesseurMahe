@@ -18,7 +18,11 @@
     "dev:web": "nx run web:dev",
     "check": "nx run-many --target=build && nx run-many --target=check",
     "install-all": "bash tools/install.sh",
-    "lock": "bash tools/uv.sh lock"
+    "lock": "bash tools/uv.sh lock",
+    "apps:modules": "mistral apps modules",
+    "apps:dev": "mistral apps dev",
+    "deploy": "mistral apps deploy",
+    "deploy:agents": "for a in agents/*/; do mistral agents deploy \"$a\"; done"
   },
   "devDependencies": {
     "@types/bun": "catalog:",
